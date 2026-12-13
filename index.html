@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sonic Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho / Navegação -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="imagensSonic/s_sonicworld_home_hero_sonic_1280x1280-785ed3fc.png.webp" alt="Logo Sonic" class="logo-img"></a>
+            <span class="logo-icon"></span> THE SONIC HUB
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#characters">Personagens</a></li>
+                <li><a href="#faq">Dúvidas Frequentes</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Hero Principal -->
+    <section class="hero">
+        <div class="hero-content">
+             <div class="Capa">
+                <a href="index.html"><img src="imagensSonic/soniccapa.jpeg" alt="Capa Sonic" class="capa-img"></a>
+            </div>
+            <h1>BEM-VINDO AO <br><span class="highlight">THE SONIC HUB</span></h1>
+            <p>O destino definitivo para fãs do Sonic! Explore perfis, história e habilidades dos seus personagens favoritos.</p>
+            <div class="hero-buttons">
+                <a href="#characters" class="btn btn-primary">EXPLORAR PERSONAGENS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Carrossel / Sliders -->
+    <section class="carousel-section" id="carousel">
+        <h2>DESTAQUES E NOVIDADES</h2>
+        <div class="carousel-container">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <img src="imagensSonic/explorenovosjogos.jpg" alt="Destaque 1 - Jogos">
+                <div class="slide-caption">
+                    <h3>Explore os Novos Jogos</h3>
+                    <p>Fique por dentro dos últimos lançamentos e aventuras em alta velocidade!</p>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="slide">
+                <img src="imagensSonic/velocidademaxima.jpg" alt="Destaque 2 - Aniversário Sonic">
+                <div class="slide-caption">
+                    <h3>Velocidade Máxima</h3>
+                    <p>Conheça os segredos por trás da velocidade do Sonic e suas transformações.</p>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="slide">
+                <img src="imagensSonic/sonicvsshadow.png" alt="Destaque 3 - Rivais">
+                <div class="slide-caption">
+                    <h3>Sonic vs Shadow</h3>
+                    <p>Reviva a rivalidade histórica entre o Ouriço Azul e a Forma de Vida Suprema.</p>
+                </div>
+            </div>
+
+            <!-- Botões do Carrossel -->
+            <button class="carousel-btn prev" id="prevSlide">&#10094;</button>
+            <button class="carousel-btn next" id="nextSlide">&#10095;</button>
+
+            <!-- Indicadores -->
+            <div class="carousel-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section class="about-section" id="about">
+        <h2>SOBRE O THE SONIC HUB</h2>
+        <div class="about-content">
+            <p>O <strong>The Sonic Hub</strong> é uma central criada por e para fãs do universo de <em>Sonic the Hedgehog</em>. Nossa missão é reunir informações detalhadas sobre os personagens, estatísticas de combate, curiosidades da franquia e notícias sobre jogos e mídias relacionadas.</p>
+        </div>
+    </section>
+
+    <!-- Seção de Personagens (Grid com links diretos para cada página) -->
+    <section class="characters-section" id="characters">
+        <h2>PERSONAGENS EM DESTAQUE</h2>
+        <div class="character-grid">
+
+            <!-- Card 1: Sonic -->
+            <div class="card card-sonic">
+                <div class="card-img-container">
+                    <img src="imagensSonic/sonic.jpeg" alt="Sonic the Hedgehog">
+                </div>
+                <div class="card-info">
+                    <h3>SONIC</h3>
+                    <span class="subtitle">O Ouriço Azul</span>
+                    <p>Super velocidade, atitude e determinação para proteger o mundo do Dr. Eggman.</p>
+                    <a href="sonic.html" class="btn-card">VER PERFIL</a>
+                </div>
+            </div>
+
+            <!-- Card 2: Tails -->
+            <div class="card card-tails">
+                <div class="card-img-container">
+                    <img src="imagensSonic/tails.jpeg" alt="Tails">
+                </div>
+                <div class="card-info">
+                    <h3>TAILS</h3>
+                    <span class="subtitle">Gênio da Tecnologia</span>
+                    <p>Raposa de duas caudas especialista em mecânica e o melhor amigo de Sonic.</p>
+                    <a href="tails.html" class="btn-card">VER PERFIL</a>
+                </div>
+            </div>
+
+            <!-- Card 3: Knuckles -->
+            <div class="card card-knuckles">
+                <div class="card-img-container">
+                    <img src="imagensSonic/knuckles.jpeg" alt="Knuckles">
+                </div>
+                <div class="card-info">
+                    <h3>KNUCKLES</h3>
+                    <span class="subtitle">Guardião da Esmeralda Mestre</span>
+                    <p>Possui uma força incrível e protege a misteriosa Ilha dos Anjos.</p>
+                    <a href="knuckles.html" class="btn-card">VER PERFIL</a>
+                </div>
+            </div>
+
+            <!-- Card 4: Shadow -->
+            <div class="card card-shadow">
+                <div class="card-img-container">
+                    <img src="imagensSonic/shadow.jpeg" alt="Shadow">
+                </div>
+                <div class="card-info">
+                    <h3>SHADOW</h3>
+                    <span class="subtitle">Forma de Vida Suprema</span>
+                    <p>O poderoso rival de Sonic que utiliza a energia Chaos Control para manipular espaço e tempo.</p>
+                    <a href="shadow.html" class="btn-card">VER PERFIL</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Seção Dúvidas Frequentes (FAQ) -->
+    <section class="faq-section" id="faq">
+        <h2>DÚVIDAS FREQUENTES (FAQ)</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">O que é o The Sonic Hub?</button>
+                <div class="faq-answer">
+                    <p>É uma plataforma dedicada a catalogar fichas técnicas, biografias e curiosidades sobre o universo de Sonic the Hedgehog.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Quantos personagens estão disponíveis no hub?</button>
+                <div class="faq-answer">
+                    <p>No momento temos fichas completas do Sonic, Tails, Knuckles e Shadow, com planos de expansão para novos personagens em breve.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">Como são calculadas as estatísticas de cada personagem?</button>
+                <div class="faq-answer">
+                    <p>As estatísticas são baseadas nos dados oficiais dos jogos principais da franquia SEGA.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Contacto (Formulário) -->
+    <section class="contact-section" id="contact">
+        <h2>ENTRE EM CONTATO</h2>
+        <form class="contact-form" id="contactForm" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso!');">
+            <div class="form-group">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+            </div>
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Assunto:</label>
+                <input type="text" id="subject" name="subject" placeholder="Assunto da mensagem" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Mensagem:</label>
+                <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">ENVIAR MENSAGEM</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
