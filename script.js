@@ -87,3 +87,29 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   tick(); setInterval(tick,1000);
 })();
+
+// Sonic 4: clicar no card mostra a foto do personagem
+(function(){
+  var preview = document.getElementById('sonic4Preview');
+  var img = document.getElementById('sonic4PreviewImg');
+  var name = document.getElementById('sonic4PreviewName');
+  if(!preview) return;
+  document.querySelectorAll('.sonic4-card').forEach(function(card){
+    card.addEventListener('click', function(){
+      document.querySelectorAll('.sonic4-card').forEach(function(c){c.classList.remove('selected');});
+      card.classList.add('selected');
+      var src = card.getAttribute('data-img');
+      if(src){
+        img.src = src;
+        img.alt = card.getAttribute('data-name');
+        img.style.display = '';
+      } else {
+        img.removeAttribute('src');
+        img.style.display = 'none';
+      }
+      name.textContent = card.getAttribute('data-name') + (src ? '' : ' — foto em breve!');
+      preview.hidden = false;
+      preview.scrollIntoView({behavior:'smooth', block:'nearest'});
+    });
+  });
+})();

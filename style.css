@@ -591,3 +591,10 @@ body {
 .sonic4-card{background:rgba(255,255,255,.04);border-left:3px solid #00e5ff;border-radius:8px;padding:16px;text-align:left}
 .sonic4-card h3{color:#fff;margin-bottom:6px}
 .sonic4-card p{font-size:13px}
+
+.sonic4-card{cursor:pointer;transition:transform .2s,border-color .2s}
+.sonic4-card:hover{transform:translateY(-3px)}
+.sonic4-card.selected{border-left-color:#ffcc00;background:rgba(255,204,0,.08)}
+.sonic4-preview{max-width:420px;margin:24px auto 0;text-align:center}
+.sonic4-preview img{width:100%;border-radius:12px;border:2px solid #00e5ff}
+.sonic4-preview span{display:block;margin-top:8px;font-weight:bold;color:#00e5ff;letter-spacing:1px;text-transform:uppercase}
